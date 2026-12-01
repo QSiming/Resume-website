@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Siming Qi — Data Science student at UC San Diego. Projects in machine learning, distributed analytics, and interactive data visualization.">
+  <meta name="theme-color" content="#122b39">
+  <title>Siming Qi — Data Science</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122b39'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia' font-size='30' fill='white'%3ESQ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="Siming Qi, back to top">Siming Qi<span class="wordmark-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a class="nav-contact" href="mailto:siming.qi0122@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Data science · UC San Diego</p>
+        <h1 id="hero-title">Turning data into<br><em>understanding.</em></h1>
+        <p class="hero-description">I’m Siming Qi, a Data Science student working with machine learning, distributed computing, and interactive visualization.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="resume.pdf" download="Siming-Qi-Resume.pdf">Download résumé <span class="file-label">PDF</span></a>
+          <a class="text-link" href="https://github.com/QSiming">Explore GitHub</a>
+        </div>
+        <div class="hero-meta"><span>San Diego, California</span><span>Expected graduation · June 2027</span></div>
+      </div>
+      <aside class="profile-panel" aria-label="Education and areas of focus">
+        <div class="panel-heading"><span class="monogram" aria-hidden="true">SQ</span><span class="panel-label">A little about me</span></div>
+        <h2>Data Science,<br> University of California,<br> San Diego</h2>
+        <p>Bachelor of Science<br>Expected June 2027</p>
+        <div class="panel-divider"></div>
+        <p class="panel-label">Areas of focus</p>
+        <ul class="focus-list"><li>Machine learning</li><li>Data engineering</li><li>Interactive visualization</li></ul>
+        <a class="panel-email" href="mailto:siming.qi0122@gmail.com">siming.qi0122@gmail.com</a>
+      </aside>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="projects-title">Projects</h2></div><p class="section-intro">From MRI segmentation to stories told through data.</p></div>
+      <div class="projects">
+        <article class="project">
+          <div class="project-overview"><p class="project-category">Machine learning</p><h3>Medical Image<br class="desktop-break"> Segmentation</h3><p class="project-type">Academic team project</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li><li>U-Net</li><li>Google Colab</li><li>CUDA</li></ul></div>
+          <div class="project-detail"><div class="project-stat"><strong>0.86241</strong><span>Leaderboard score <span class="stat-note">from 0.63760</span></span></div><ul class="project-bullets"><li>Optimized an ensemble of U-Net models for MRI organ segmentation, achieving a 35.3% relative score improvement and ranking 24th out of 56 participants.</li><li>Implemented patient-level validation, multi-slice inputs, and high-resolution abdominal cropping to improve segmentation performance.</li></ul></div>
+        </article>
+        <article class="project">
+          <div class="project-overview"><p class="project-category">Data engineering</p><h3>Distributed<br class="desktop-break"> Data Analytics</h3><p class="project-type">Academic team project</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Dask</li><li>AWS EC2</li><li>S3</li></ul></div>
+          <div class="project-detail"><div class="project-stat"><strong>136.91<span class="stat-unit">s</span></strong><span>Seven analytics tasks <span class="stat-note">5 EC2 instances · 16 workers</span></span></div><ul class="project-bullets"><li>Configured a distributed computing cluster across five AWS EC2 instances with 16 Dask workers, completing seven large-scale data analytics tasks in 136.91 seconds.</li><li>Implemented parallel aggregations, correlation analysis, missing-value analysis, and referential integrity checks on Amazon review and product datasets.</li></ul></div>
+        </article>
+        <article class="project">
+          <div class="project-overview"><p class="project-category">Statistical analysis</p><h3>Recipe Rating<br class="desktop-break"> Analysis &amp; Prediction</h3><p class="project-type">Academic project</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>GitHub Pages</li></ul></div>
+          <div class="project-detail"><div class="project-stat"><strong>83,782</strong><span>Recipes analyzed <span class="stat-note">731,927 user interactions</span></span></div><ul class="project-bullets"><li>Cleaned and integrated recipe and user interaction datasets; conducted exploratory data analysis, permutation tests, and hypothesis testing to identify rating patterns.</li><li>Engineered features, handled missing values and outliers, and compared Linear and Ridge Regression models using RMSE and R².</li></ul><a class="project-link" href="https://qsiming.github.io/recipe-rating-analysis/">View project</a></div>
+        </article>
+        <article class="project">
+          <div class="project-overview"><p class="project-category">Data visualization</p><h3>Interactive Visualization<br class="desktop-break"> &amp; Scrollytelling</h3><p class="project-type">Academic project</p><ul class="tags" aria-label="Technologies"><li>JavaScript</li><li>D3.js</li><li>HTML</li><li>CSS</li><li>Scrollama</li><li>GitHub Pages</li></ul></div>
+          <div class="project-detail"><p class="project-lead">Making Git history explorable.</p><ul class="project-bullets"><li>Built an interactive D3.js visualization of Git commit history with dynamic filtering, animated scatterplots, tooltips, and time-based controls.</li><li>Implemented scroll-driven storytelling with Scrollama and a unit visualization that encoded file size and programming language using position, size, and color.</li></ul></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><div><p class="eyebrow">Beyond the classroom</p><h2 id="experience-title">Experience</h2></div></div>
+      <article class="experience"><div><p class="date">December 2024 – October 2025</p><h3>The McMillan Law Firm, APC</h3><p class="role">Part-Time Legal Assistant</p></div><ul class="project-bullets"><li>Queried, cleaned, and validated case, billing, and administrative records using SQL and spreadsheet tools; checked missing, duplicate, and inconsistent entries before reporting.</li><li>Conducted legal and factual research by gathering case documents, statutes, and supporting materials, then prepared concise evidence summaries for attorney review.</li></ul></article>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><div><p class="eyebrow">The toolkit</p><h2 id="skills-title">Technical skills</h2></div></div>
+      <dl class="skills"><div><dt>Programming</dt><dd>Python, SQL, R, JavaScript, HTML, CSS</dd></div><div><dt>Libraries</dt><dd>pandas, NumPy, scikit-learn, PyTorch, Dask, D3.js, Scrollama, Matplotlib</dd></div><div><dt>Tools</dt><dd>AWS (EC2, S3), PostgreSQL, Git, GitHub, Jupyter Notebook, VS Code, Microsoft Excel, RStudio</dd></div></dl>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div><p class="eyebrow">Let’s connect</p><h2 id="contact-title">Have a conversation<br>about data.</h2></div><div class="contact-links"><a href="mailto:siming.qi0122@gmail.com">siming.qi0122@gmail.com</a><a href="tel:+18588995178">(858) 899-5178</a><a href="https://github.com/QSiming">GitHub · QSiming</a></div></section>
+  </main>
+  <footer><span>Siming Qi</span><span>Data Science · San Diego, CA</span><a href="#top">Back to top</a></footer>
+</body>
+</html>
